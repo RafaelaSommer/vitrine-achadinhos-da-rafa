@@ -6,7 +6,7 @@ Site oficial da **Achadinhos da Rafa** — todos os achadinhos em um só lugar: 
 
 ## Sobre o site
 
-- Catálogo com **231 produtos** em **24 categorias** (Beleza, Moda Feminina, Casa, Pet e mais)
+- Catálogo com **232 produtos** em **24 categorias** (Beleza, Moda Feminina, Casa, Pet e mais)
 - Busca por nome e filtro por categoria
 - Cada produto tem botão direto pra loja: **Comprar na Shopee** ou **Comprar na TikTok Shop**
 - **Sem preços exibidos** — o valor é sempre o da loja no momento da compra
